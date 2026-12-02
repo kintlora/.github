@@ -25,7 +25,7 @@
 
 | Product | Status | Description |
 | :--- | :--- | :--- |
-| **[`kintlora-for-woocommerce`](https://github.com/kintlora/kintlora-for-woocommerce)** | `Live on WP.org · v0.2.4` | Open-source (GPLv2+) WISMO shipment tracking, item-level partial returns portal (`[kintlora_portal]`), EU Directive 2023/2673 withdrawal button + PDF audit receipts (`[kintlora_eu_withdrawal]`), 110% store-credit retention, WC 11.3 refund &amp; restock, anti-bot protection, HPOS native, and WordPress Abilities API (MCP). **[Install on WordPress.org →](https://wordpress.org/plugins/kintlora-for-woocommerce/)** |
+| **[`kintlora-for-woocommerce`](https://github.com/kintlora/kintlora-for-woocommerce)** | `Live on WP.org · v0.2.5` | Open-source (GPLv2+) WISMO shipment tracking, item-level partial returns portal (`[kintlora_portal]`), EU Directive 2023/2673 withdrawal button + PDF audit receipts (`[kintlora_eu_withdrawal]`), 110% store-credit retention, WC 11.3 refund &amp; restock, anti-bot protection, HPOS native, and WordPress Abilities API (MCP). **[Install on WordPress.org →](https://wordpress.org/plugins/kintlora-for-woocommerce/)** |
 | **[Kintlora Cloud](https://kintlora.com/app)** | `Beta · Live` | Optional edge-hosted companion on Cloudflare Workers + D1 with HMAC-SHA256 store keys, Passkeys + TOTP 2FA, policy guardrails, and 30 free monthly return evaluations. |
 | **Shopify &amp; Post-Purchase Lab** | `Upcoming` | Shopify adapter sharing the same Cloud engine, multimodal damage photo verification, and one-click Stripe / PayPal chargeback evidence PDF packs. |
 
