@@ -13,18 +13,11 @@
 
 <p align="center">
   <a href="https://wordpress.org/plugins/kintlora-for-woocommerce/"><strong>WordPress.org Plugin</strong></a> ·
-  <a href="https://youtu.be/Ob0hb_lUpAg"><strong>60s Video Walkthrough</strong></a> ·
   <a href="https://wp.demo.kintlora.com">Live Demo Store</a> ·
   <a href="https://kintlora.com">Studio Website</a> ·
   <a href="https://kintlora.com/products/woocommerce-returns">Returns for WooCommerce</a> ·
   <a href="https://kintlora.com/app">Cloud Dashboard</a> ·
   <a href="mailto:hello@kintlora.com">hello@kintlora.com</a>
-</p>
-
-<p align="center">
-  <a href="https://youtu.be/Ob0hb_lUpAg">
-    <img src="https://img.youtube.com/vi/Ob0hb_lUpAg/maxresdefault.jpg" alt="Kintlora for WooCommerce 60-Second Walkthrough" width="720" />
-  </a>
 </p>
 
 ---
