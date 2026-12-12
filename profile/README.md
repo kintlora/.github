@@ -1,37 +1,30 @@
-<p align="center">
-  <a href="https://kintlora.com">
-    <img src="https://kintlora.com/logo.svg" alt="Kintlora" width="72" height="72" />
-  </a>
-</p>
+# Kintlora
 
-<h1 align="center">Kintlora</h1>
+**Everything after “Order placed”**
 
-<p align="center">
-  <strong>Independent open-core software studio building calm, durable tools for modern commerce.</strong><br />
-  100% bootstrapped. Local-first by default. Built for the long haul.
-</p>
+We build open-source WooCommerce plugins for the questions shoppers ask after checkout. Where’s my order? Can I return one item? When will I get my refund?
 
-<p align="center">
-  <a href="https://wordpress.org/plugins/kintlora-for-woocommerce/"><strong>WordPress.org Plugin</strong></a> ·
-  <a href="https://wp.demo.kintlora.com">Live Demo Store</a> ·
-  <a href="https://kintlora.com">Studio Website</a> ·
-  <a href="https://kintlora.com/products/woocommerce-returns">Returns for WooCommerce</a> ·
-  <a href="https://kintlora.com/app">Cloud Dashboard</a> ·
-  <a href="mailto:hello@kintlora.com">hello@kintlora.com</a>
-</p>
+[Try the demo store](https://wp.demo.kintlora.com/) · [Explore Kintlora](https://kintlora.com/) · [Open the console](https://kintlora.com/console/stores)
 
----
+## Choose a starting point
 
-### Products
+| What you need | What to use |
+| --- | --- |
+| Let shoppers track shipments and return individual items | **[Kintlora for WooCommerce](https://github.com/kintlora/kintlora-for-woocommerce)** runs in WordPress. Manage refunds, restocking, store credit and EU withdrawal requests in WooCommerce. [Install from WordPress.org](https://wordpress.org/plugins/kintlora-for-woocommerce/) |
+| Answer order questions in chat | **[Postlora for WooCommerce](https://github.com/kintlora/postlora-for-woocommerce)** verifies order access, answers policy questions and hands conversations to your team. Use your own model provider, self-host a model or choose [Postlora Managed AI](https://kintlora.com/products/postlora). |
+| Review claims and prepare dispute evidence | **[Kintlora Returns Cloud](https://kintlora.com/products/woocommerce-returns#pricing)** checks policies, drafts multilingual replies and prepares evidence PDFs for manual submission to Stripe or PayPal. |
 
-| Product | Status | Description |
-| :--- | :--- | :--- |
-| **[`kintlora-for-woocommerce`](https://github.com/kintlora/kintlora-for-woocommerce)** | `Live on WP.org · v0.2.8` | Open-source (GPLv2+) WISMO shipment tracking, item-level partial returns portal (`[kintlora_portal]`) with up to 5 buyer damage photos (mandatory consent, private 30-day review in WP Admin), merchant-controlled Auto-Approve &amp; instant 110% Store Credit coupons, EU Directive 2023/2673 (§ 356a BGB) two-step withdrawal button + 14-day UTC refund clock + SHA-256 PDF audit receipts (`[kintlora_eu_withdrawal]`), WC 11.3 refund &amp; restock, responsive Returns Dashboard, complete German (`de_DE`) localization, zero Action Scheduler bloat, HPOS native, and WordPress Abilities API (MCP). **[Install on WordPress.org →](https://wordpress.org/plugins/kintlora-for-woocommerce/)** |
-| **[Kintlora Cloud](https://kintlora.com/app)** | `Live` | Optional edge-hosted companion on Cloudflare Workers + D1 + R2 with per-store HMAC-SHA256 keys, Passkeys + TOTP 2FA, deterministic policy guardrails, 30-day private R2 photo review in Cloud Console, AI damage-photo triage, 10 free monthly evaluations &amp; 1 watermark-free Chargeback Evidence PDF on Free, plus unlimited 1-click SHA-256 Stripe / WooPayments / PayPal Chargeback Evidence PDFs with embedded buyer damage photos (white-label for up to 15 client stores on Agency) and self-serve Paddle billing. |
-| **[`wp-theme`](https://github.com/kintlora/wp-theme)** | `Live · v1.0.0` | Lightweight editorial Nordic WordPress &amp; WooCommerce theme with native styling for Kintlora returns, WISMO tracking, and EU 2023/2673 compliance. **[Live Demo →](https://wp.demo.kintlora.com)** |
-| **Shopify &amp; Post-Purchase Lab** | `Upcoming` | Shopify App Store adapter sharing the same flat-tier Cloud returns and chargeback defense engine, plus cross-store return abuse risk signals. |
+The two plugins work independently. Install both to let verified shoppers start a return in chat, review eligible items and confirm their request. You choose whether to offer store credit and how much bonus to include.
 
-### How We Build
-- **Bootstrapped &amp; Calm** — No silent auto-upgrades, no dark patterns, no paywalls on CSV exports.
-- **Local-First &amp; Open-Core** — Core plugins run 100% locally in your database with zero lock-in.
-- **Direct to Engineers** — Remote-first independent studio shipping transparently with a [public roadmap](https://kintlora.com/products/woocommerce-returns#roadmap).
+For hosted features, [connect your WooCommerce store once](https://kintlora.com/console/stores). Enable Returns Cloud, Postlora Managed AI or both for that store. Each service has its own plan.
+
+## What we’re working on
+
+Our next focus is automating Stripe disputes through Stripe Connect and alerting merchants earlier to payment account risks. Shopify support is planned for a later phase. Follow the [public roadmap](https://kintlora.com/products/woocommerce-returns#roadmap) for availability.
+
+## Explore the project
+
+- [WooCommerce guides](https://kintlora.com/guides) and [refund fee calculator](https://kintlora.com/tools/refund-fee-calculator)
+- [WordPress theme used in the demo store](https://github.com/kintlora/wp-theme)
+- [Returns issues](https://github.com/kintlora/kintlora-for-woocommerce/issues) and [Postlora issues](https://github.com/kintlora/postlora-for-woocommerce/issues)
+- [Contact the team](mailto:hello@kintlora.com) for account questions. Please keep customer details and credentials out of public issues.
